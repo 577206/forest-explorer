@@ -1,0 +1,6 @@
+{
+  "name": "forest-explorer",
+  "description": "A pixel-art 2D sandbox exploration game built with React + TypeScript. Procedurally generated forest maps, day/night cycle, resource collection, and AI-powered level events via Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
